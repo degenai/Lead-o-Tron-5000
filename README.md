@@ -1,5 +1,13 @@
 # Lead-o-Tron 5000 💪
 
+> **This desktop app is retired. The Lead-o-Tron is now part of The People's Elbow.**
+>
+> It runs in the browser at [peoples-elbow.com/crm.html](https://peoples-elbow.com/crm.html): no install, no account,
+> and your leads stay in your own browser or your own Google Drive. The code and the write-up live in the
+> [peoples-elbow repo](https://github.com/degenai/peoples-elbow#the-lead-o-tron-crm).
+>
+> This repo is the original Electron version from January 2026, kept for reference. Everything below describes that version.
+
 **Personal CRM for The People's Elbow - Door-to-door outreach tracking**
 
 A lightweight desktop app for tracking business outreach visits for chair massage card distribution. Built with the same mutual aid spirit as [peoples-elbow.com](https://peoples-elbow.com).
